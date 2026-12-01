@@ -91,6 +91,6 @@ $('form').onsubmit=async e=>{
   e.target.reset();closeModal();filter='All';document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x.dataset.cat==='All'));await loadIdeas();toast('Your idea is now shared with everyone.');
   document.querySelector('#projects').scrollIntoView({behavior:'smooth'});
 };
-supabaseClient.auth.onAuthStateChange((_event,session)=>{currentUser=session?.user||null;updateAuthUI();loadIdeas();});
+supabaseClient.auth.onAuthStateChange((_event,session)=>{currentUser=session?.user||null;updateAuthUI();setTimeout(()=>loadIdeas(),0);});
 (async()=>{await refreshUser();if(currentUser){try{await ensureProfile(currentUser);}catch(e){console.warn('Profile setup:',e.message);}}await loadIdeas();})();
 </script></body></html>
