@@ -88,8 +88,8 @@ async function translateText(text){
   const result=translated.join(' ');translationCache.set(key,result);return result;
 }
 async function showTranslation(text,host,button){
-  const old=host.textContent;host.hidden=false;host.textContent='Translating…';button.disabled=true;
-  try{host.textContent=await translateText(text);button.textContent='Hide translation';button.onclick=()=>{host.hidden=!host.hidden;button.textContent=host.hidden?'Show translation':'Hide translation';};}
+  host.hidden=false;host.textContent='Translating…';button.disabled=true;
+  try{host.textContent=await translateText(text);button.dataset.translated='true';button.textContent='Hide translation';}
   catch(err){host.textContent=err.message||'Translation failed.';button.textContent='Try again';}
   finally{button.disabled=false;}
 }
@@ -99,7 +99,7 @@ async function translateIdea(id,button){
 }
 async function translateChatMessage(id,button){
   const m=globalChatRows.find(x=>x.id===id);if(!m)return;
-  const host=$('translated-chat-'+id);await showTranslation(m.content,host,button);
+  const host=$('translated-chat-'+id);if(button.dataset.translated==='true'){host.hidden=!host.hidden;button.textContent=host.hidden?'Show translation':'Hide translation';return;}await showTranslation(m.content,host,button);
 }
 async function loadGlobalChat(){
   const host=$('globalChatFeed');if(!host)return;
