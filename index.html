@@ -192,6 +192,57 @@ footer{padding-top:30px;padding-bottom:42px;letter-spacing:.035em}
 @media(max-width:560px){#projects .sectionHead,#teams .sectionHead{align-items:flex-start}#projects .sectionHead .btn,#teams .sectionHead .btn{white-space:nowrap;padding:10px 12px;font-size:11px}#projects .filters{overflow-x:auto;flex-wrap:nowrap;padding:2px 1px 9px;scrollbar-width:none}#projects .filters::-webkit-scrollbar{display:none}#projects .filter{flex:0 0 auto}#projects .grid,#teams .teamGrid{grid-template-columns:1fr;gap:12px}#projects .project,#teams .teamCard{min-height:0;padding:18px}#teams .teamCard .teamMeta{align-items:center}}
 @media(hover:none){#projects .project:hover,#teams .teamCard:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){#projects .project,#teams .teamCard,#projects .filter,#projects .project .vote,#teams .teamCard .teamAction{transition:none}}
+</style><style id="humanity-community-chat-polish">
+/* Global conversation and member discovery */
+#globalChat{position:relative}
+#globalChat .sectionHead{padding-bottom:17px;border-bottom:1px solid #a9d8ff18}
+#globalChat .sectionHead h2{font-size:clamp(27px,3vw,36px);letter-spacing:-.055em}
+#globalChat .globalChatPanel{position:relative;overflow:hidden;padding:clamp(14px,2.4vw,24px);border:1px solid #73f0e538;border-radius:22px;background:linear-gradient(145deg,rgba(20,43,66,.97),rgba(7,18,31,.99));box-shadow:0 18px 48px #0004,inset 0 1px #ffffff12}
+#globalChat .globalChatPanel:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,#8bc4ff,#73f0e5,transparent);pointer-events:none}
+#globalChat .translateBar{padding:13px 15px;margin-bottom:14px;border-radius:14px;border-color:#ffffff18;background:#071625aa}
+#globalChat .translateBar label{font-weight:700}
+#globalChat .translateBar select{min-height:39px;border-radius:9px;background:#10243a;border:1px solid #ffffff20;color:#e8f4ff;padding:8px}
+#globalChat .globalChatFeed{max-height:490px;gap:11px;padding:4px 3px 12px;scrollbar-color:#42617b transparent}
+#globalChat .globalChatMessage{position:relative;padding:13px 14px;border-radius:15px;border-color:#ffffff12;background:linear-gradient(115deg,#102238,#0a1727);box-shadow:0 5px 16px #0002;transition:border-color .2s ease,transform .2s ease}
+#globalChat .globalChatMessage:hover{border-color:#73f0e54d;transform:translateY(-1px)}
+#globalChat .globalChatMessage .profileBadge{width:37px;height:37px;min-width:37px;margin-right:2px;border:1px solid #73f0e566;box-shadow:0 0 15px #73f0e51c}
+#globalChat .globalChatBody strong{color:#f0f7ff;font-size:13px}
+#globalChat .globalChatBody small{display:inline-block;color:#83a0bb;font-size:10px}
+#globalChat .globalChatBody p{font-size:13px;line-height:1.65;color:#d9e7f5}
+#globalChat .globalChatForm{align-items:stretch;padding-top:13px;border-top:1px solid #ffffff14}
+#globalChat .globalChatForm textarea{min-height:52px;padding:13px 14px;border-radius:13px;background:#071523;border-color:#ffffff22;line-height:1.5}
+#globalChat .globalChatForm textarea:focus{outline:none;border-color:#73f0e5aa;box-shadow:0 0 0 3px #73f0e518}
+#globalChat .globalChatForm button{border-radius:13px;min-width:140px;box-shadow:0 7px 20px #73f0e51c;transition:transform .2s ease,filter .2s ease}
+#globalChat .globalChatForm button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+#globalChat #globalChatHint{line-height:1.6}
+#directoryBack .modal{width:min(720px,100%);max-height:88vh;overflow:auto;background:linear-gradient(145deg,#142940,#0a1727);border-color:#73f0e53b;box-shadow:0 24px 70px #0008}
+#directoryBack .field input{min-height:46px;border-radius:12px}
+#directoryResults{gap:12px!important;margin-top:16px}
+#directoryResults>button{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:16px!important;border-radius:16px!important;background:linear-gradient(145deg,#142b43,#0a192a)!important;border:1px solid #ffffff16!important;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+#directoryResults>button:hover{transform:translateY(-3px);border-color:#73f0e577!important;box-shadow:0 14px 28px #0004}
+#directoryResults>button .profileBadge{width:44px;height:44px;font-size:16px}
+#directoryResults>button strong{font-size:14px;color:#f0f7ff}
+#directoryResults>button .muted{font-size:11px}
+#directoryResults>button .tag{margin-top:3px;padding:6px 9px;border-radius:20px;background:#73f0e510}
+#publicProfileView{border-top-color:#ffffff20!important}
+#publicProfileView h2{font-size:25px;letter-spacing:-.04em}
+#publicProfileView h3{margin-top:23px!important;color:#b9f5ee}
+#publicProfileView article{border-radius:14px!important;background:linear-gradient(120deg,#142b43,#0a192a)!important;border-color:#ffffff18!important;padding:14px!important}
+@media(max-width:560px){
+ #globalChat .sectionHead{gap:12px}
+ #globalChat .sectionHead .btn{align-self:flex-start}
+ #globalChat .globalChatPanel{padding:12px;border-radius:17px}
+ #globalChat .globalChatFeed{max-height:56vh}
+ #globalChat .globalChatForm{flex-direction:column}
+ #globalChat .globalChatForm button{align-self:stretch;min-height:44px}
+ #globalChat .translateBar{align-items:stretch}
+ #globalChat .translateBar label{flex:1;min-width:120px}
+ #globalChat .translateBar label select{width:100%}
+ #directoryBack .modal{padding:17px}
+ #directoryResults{grid-template-columns:1fr!important}
+}
+@media(hover:none){#globalChat .globalChatMessage:hover,#directoryResults>button:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){#globalChat .globalChatMessage,#globalChat .globalChatForm button,#directoryResults>button{transition:none}}
 </style></head><body>
 <header><div class="wrap nav"><a class="brand" href="#" aria-label="HUMANITY ONE home"><b>◎</b>HUMANITY ONE</a><button class="navToggle btn ghost" type="button" aria-expanded="false" aria-controls="navActions" onclick="toggleNavMenu()">☰ <span>Menu</span></button><nav class="navActions" id="navActions" aria-label="Main navigation"><a class="btn ghost navLink" href="#projects" onclick="closeNavMenu()">Explore</a><a class="btn ghost navLink" href="#world" onclick="closeNavMenu()">World map</a><a class="btn ghost navLink" href="#teams" onclick="closeNavMenu()">Teams</a><button class="btn ghost" onclick="openDirectory();closeNavMenu()">Community</button><button class="btn ghost" onclick="document.getElementById('globalChat').scrollIntoView({behavior:'smooth'});closeNavMenu()">🌍 Global chat</button><button class="btn ghost" id="notificationButton" style="display:none" onclick="openNotifications();closeNavMenu()">🔔 <span id="notificationCount"></span></button><button class="btn ghost" id="messagesButton" style="display:none" onclick="openMessages();closeNavMenu()">✉ Messages</button><button class="btn ghost" id="profileButton" style="display:none" onclick="openProfile();closeNavMenu()">My profile</button><button class="btn ghost" id="authButton" onclick="handleAuthButton();closeNavMenu()">Sign in</button><button class="btn" onclick="openModal();closeNavMenu()">＋ Create idea</button></nav></div></header>
 <main class="wrap"><section class="hero"><div><div class="heroPill"><span class="liveDot"></span> A GLOBAL PLATFORM FOR POSITIVE CHANGE</div><h1>One planet.<br><span class="gradient">One shared future.</span></h1><p class="lead">Big changes begin with people who decide to act together. Discover ideas, join meaningful projects and help turn a better future into something real.</p><div class="actions"><button class="btn heroPrimary" onclick="document.querySelector('#projects').scrollIntoView({behavior:'smooth'})">Explore projects <span>↗</span></button><button class="btn ghost" onclick="openModal()">＋ Share your idea</button></div><div class="heroTrust"><span>✦ Open to everyone</span><span>✦ Built for collaboration</span><span>✦ Progress over promises</span></div></div><div class="globeBox"><div class="globe"><div class="orbit"></div><div class="orbit orbitTwo"></div></div><div class="globeFloat floatOne"><span>✦</span><div><strong>People-powered</strong><small>Change starts here</small></div></div><div class="globeFloat floatTwo"><span>◎</span><div><strong>One community</strong><small>Many possibilities</small></div></div><div class="globeSignal"><i></i> CONNECTED BY PURPOSE · NOT BY BORDERS</div><div class="caption">HUMANITY ONE · GLOBAL COMMUNITY</div></div></section><div class="movementTicker" aria-label="Our values"><div class="tickerTrack"><span>IDEAS WITHOUT BORDERS</span><b>✳</b><span>PEOPLE INTO ACTION</span><b>✳</b><span>ONE SHARED FUTURE</span><b>✳</b><span>BUILD SOMETHING THAT MATTERS</span><b>✳</b><span>IDEAS WITHOUT BORDERS</span><b>✳</b><span>PEOPLE INTO ACTION</span><b>✳</b><span>ONE SHARED FUTURE</span><b>✳</b><span>BUILD SOMETHING THAT MATTERS</span><b>✳</b></div></div><section class="stats"><div class="stat"><strong id="countProjects">03</strong><span>Ideas in this demo</span></div><div class="stat"><strong id="countVotes">128</strong><span>Community signals</span></div><div class="stat"><strong id="countPeople">24</strong><span>Interested people*</span></div><div class="stat"><strong>01</strong><span>Shared planet</span></div></section>
