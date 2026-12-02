@@ -59,6 +59,82 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--cyan);outline-offse
 @media(max-width:800px){.hero{padding-top:54px;min-height:0}.nav{height:auto;min-height:68px;padding-top:10px;padding-bottom:10px;align-items:flex-start;flex-direction:column}.nav>div:last-child{width:100%;justify-content:flex-start;flex-wrap:wrap}.nav>div:last-child .btn{padding:9px 11px;font-size:11px}.globeBox{margin-top:8px}}
 @media(max-width:560px){.hero{padding-top:38px}.hero h1{font-size:clamp(39px,12vw,58px)}.stats{gap:9px}.stat{padding:14px}.stat strong{font-size:23px}.project,.teamCard{border-radius:15px}.cta{padding:23px}.globalChatPanel{padding:12px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style><style id="humanity-premium-refresh">
+/* HUMANITY ONE — premium visual layer */
+:root{--surface:rgba(15,29,47,.78);--surface2:rgba(9,20,34,.88);--edge:rgba(151,194,232,.16);--edge-hot:rgba(115,240,229,.48)}
+body{background-color:#050a12;background-image:radial-gradient(ellipse at 50% -18%,#26517a80,transparent 52%),radial-gradient(ellipse at 0% 60%,#123c4b35,transparent 35%),radial-gradient(ellipse at 100% 85%,#233d6930,transparent 38%),linear-gradient(180deg,#070e19,#050a12 70%);background-attachment:fixed}
+.wrap{max-width:1180px}
+header{background:rgba(5,10,18,.78);border-bottom:1px solid var(--edge);box-shadow:0 12px 40px #0004}
+.nav{height:76px}
+.brand{font-size:14px;letter-spacing:.19em}
+.brand b{font-size:26px}
+.hero{position:relative;isolation:isolate;gap:clamp(28px,5vw,70px);padding-top:92px;padding-bottom:72px}
+.hero>div:first-child{position:relative;z-index:1}
+.hero h1{font-size:clamp(48px,7.3vw,88px);line-height:.98;letter-spacing:-.075em;max-width:740px}
+.hero .lead{font-size:clamp(16px,1.5vw,19px);max-width:610px}
+.hero .actions .btn{padding:14px 20px}
+.hero .muted{letter-spacing:.015em}
+.globeBox{height:390px;border-radius:34px;border-color:#8bc4ff33;background:radial-gradient(ellipse at 50% 45%,#25577b80,transparent 55%),linear-gradient(145deg,#132c47,#081321 78%);box-shadow:0 28px 80px #0007,inset 0 1px #ffffff18}
+.globeBox:before{content:"HUMANITY • CONNECTED";position:absolute;top:22px;left:24px;padding:7px 11px;border:1px solid #73f0e544;border-radius:30px;color:#b8f8f2;background:#06131dbb;font-size:9px;letter-spacing:.18em;font-weight:800;z-index:2}
+.globe{width:min(66%,260px);box-shadow:inset -28px -22px 42px #020916,0 0 80px #479fe966,0 0 150px #68e2df22}
+.orbit{inset:-13%;border-color:#73f0e566}
+.caption{font-size:9px;letter-spacing:.2em}
+.stats{gap:14px;margin-top:0;margin-bottom:76px}
+.stat{min-height:112px;display:flex;flex-direction:column;justify-content:center;padding:20px 22px;border-radius:20px;background:linear-gradient(145deg,#142740d9,#0b1727eF);border-color:var(--edge);box-shadow:0 14px 35px #0003,inset 0 1px #ffffff0b}
+.stat strong{font-size:clamp(27px,3vw,36px);line-height:1.15}
+.stat span{margin-top:7px;letter-spacing:.03em}
+main>section:not(.hero):not(.stats){margin-bottom:76px!important}
+.sectionHead{align-items:center;margin-bottom:24px}
+.sectionHead h2{font-size:clamp(25px,3vw,34px);margin-top:7px}
+.sectionHead p{margin:7px 0 0;max-width:560px;line-height:1.65}
+.eyebrow{font-size:10px;letter-spacing:.22em}
+#worldMap{border-radius:22px;border-color:var(--edge);box-shadow:0 18px 50px #0004}
+.grid,.teamGrid{gap:17px}
+.project,.teamCard{border-radius:20px;padding:21px;background:linear-gradient(150deg,#14263d,#0b1727);border-color:var(--edge);box-shadow:0 14px 36px #0003,inset 0 1px #ffffff09}
+.project{min-height:280px}
+.project h3{font-size:20px;line-height:1.22}
+.project p,.teamCard p{line-height:1.7}
+.teamCard{min-height:235px}
+.filter{padding:9px 15px;border-color:var(--edge);background:#0d1a2a}
+.filter.active{box-shadow:0 0 22px #73f0e51b}
+.leaderGrid{gap:17px}
+.leaderCard{border-radius:20px;padding:20px;background:linear-gradient(150deg,#14263d,#0b1727);border-color:var(--edge)}
+.leaderRow{padding:11px;border-radius:12px}
+.globalChatPanel{border-radius:22px;padding:22px;background:linear-gradient(150deg,#12243a,#091523);border-color:var(--edge)}
+.globalChatFeed{max-height:480px;padding:5px}
+.globalChatMessage{border-radius:15px;padding:13px 14px;background:linear-gradient(120deg,#132943,#0b1929);border-color:#ffffff12}
+.globalChatBody p{line-height:1.65}
+.translateBar{border-radius:15px;padding:15px;background:#0b1929;border-color:var(--edge)}
+.cta{margin-top:10px!important;padding:clamp(25px,4vw,42px);border-radius:26px;border-color:#73f0e544;background:radial-gradient(ellipse at 88% 20%,#2c789344,transparent 48%),linear-gradient(115deg,#142c45,#0b1727);box-shadow:0 20px 55px #0004}
+.cta h2{font-size:clamp(24px,3vw,34px)}
+footer{padding-top:30px;padding-bottom:42px;letter-spacing:.035em}
+.modal{border-radius:24px;background:linear-gradient(145deg,#162b43,#0a1524);border-color:#8bc4ff33}
+.field input,.field textarea,.field select{background:#071321;border-color:#ffffff20}
+.btn{letter-spacing:.01em}
+.btn:not(.ghost):hover{box-shadow:0 9px 30px #73f0e53b,0 0 0 1px #ffffff22 inset}
+.profileBadge{box-shadow:0 0 0 2px #0b1727,0 0 0 3px #73f0e555}
+.mapNote{line-height:1.6}
+.reveal-item{opacity:0;transform:translateY(22px) scale(.99);transition:opacity .65s cubic-bezier(.2,.7,.2,1),transform .65s cubic-bezier(.2,.7,.2,1)}
+.reveal-item.is-visible{opacity:1;transform:translateY(0) scale(1)}
+@media(max-width:800px){
+ .nav{height:auto;min-height:70px}
+ .hero{padding-top:58px;padding-bottom:48px;gap:24px}
+ .globeBox{height:310px}
+ .stats{margin-bottom:58px}
+ main>section:not(.hero):not(.stats){margin-bottom:58px!important}
+}
+@media(max-width:560px){
+ .hero{padding-top:42px}
+ .hero h1{font-size:clamp(43px,13vw,64px)}
+ .globeBox{height:270px;border-radius:25px}
+ .stat{min-height:98px;padding:15px;border-radius:16px}
+ .project,.teamCard{padding:18px;border-radius:17px}
+ .sectionHead{gap:12px}
+ .globalChatPanel{padding:13px;border-radius:17px}
+ .globalChatMessage{padding:10px}
+ .cta{border-radius:20px}
+}
+@media(prefers-reduced-motion:reduce){.reveal-item{opacity:1;transform:none;transition:none}}
 </style></head><body>
 <header><div class="wrap nav"><a class="brand" href="#"><b>◎</b>HUMANITY ONE</a><div style="display:flex;gap:8px;align-items:center"><button class="btn ghost" onclick="openDirectory()">Community</button><button class="btn ghost" onclick="document.getElementById('globalChat').scrollIntoView({behavior:'smooth'})">🌍 Global chat</button><button class="btn ghost" id="notificationButton" style="display:none" onclick="openNotifications()">🔔 <span id="notificationCount"></span></button><button class="btn ghost" id="messagesButton" style="display:none" onclick="openMessages()">✉ Messages</button><button class="btn ghost" id="profileButton" style="display:none" onclick="openProfile()">My profile</button><button class="btn ghost" id="authButton" onclick="handleAuthButton()">Sign in</button><button class="btn" onclick="openModal()">＋ Create idea</button></div></div></header>
 <main class="wrap"><section class="hero"><div><div class="eyebrow">● A global platform for positive change</div><h1>One planet.<br><span class="gradient">One shared future.</span></h1><p class="lead">Big changes begin with people who decide to act together. Discover ideas, join meaningful projects and help turn a better future into something real.</p><div class="actions"><button class="btn" onclick="document.querySelector('#projects').scrollIntoView({behavior:'smooth'})">Explore projects →</button><button class="btn ghost" onclick="openModal()">Share your idea</button></div><div class="muted">✦ Open to everyone　 ✦ Built for collaboration　 ✦ Progress over promises</div></div><div class="globeBox"><div class="globe"><div class="orbit"></div></div><div class="caption">CONNECTED BY PURPOSE · NOT BY BORDERS</div></div></section>
@@ -387,4 +463,27 @@ $('form').onsubmit=async e=>{
 };
 supabaseClient.auth.onAuthStateChange((_event,session)=>{currentUser=session?.user||null;updateAuthUI();setTimeout(()=>loadIdeas(),0);});
 (async()=>{await refreshUser();if(currentUser){try{await ensureProfile(currentUser);}catch(e){console.warn('Profile setup:',e.message);}}await loadIdeas();startGlobalChatAutoRefresh();})();
+</script><script id="humanity-scroll-motion">
+(()=> {
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const selector='.hero,.stat,#world,#leaderboard,#globalChat,#projects,#teams,.cta,.project,.teamCard,.leaderCard';
+  const seen=new WeakSet();
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
+    });
+  },{threshold:.08,rootMargin:'0px 0px -35px 0px'});
+  const watch=root=>{
+    if(root.nodeType!==1)return;
+    if(root.matches(selector)&&!seen.has(root)){
+      seen.add(root);root.classList.add('reveal-item');observer.observe(root);
+    }
+    root.querySelectorAll?.(selector).forEach(el=>{
+      if(!seen.has(el)){seen.add(el);el.classList.add('reveal-item');observer.observe(el);}
+    });
+  };
+  document.querySelectorAll(selector).forEach(el=>watch(el));
+  const mutationObserver=new MutationObserver(records=>records.forEach(record=>record.addedNodes.forEach(watch)));
+  mutationObserver.observe(document.body,{childList:true,subtree:true});
+})();
 </script></body></html>
